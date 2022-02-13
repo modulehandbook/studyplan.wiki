@@ -1,1 +1,3 @@
-todo
+## Server
+
+## deployment
