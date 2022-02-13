@@ -38,8 +38,9 @@ Im Client ordner ist alles, was mit der Vue-Seite zu tun hat.
 * .filesToDeploy - Liste von files, welche auf den HTW-Server deployed werden sollen
 * .gitignore - 
 * Dockerfile-Dev - konfiguration vom development docker image
-* Dockerfile-Dev - konfiguration vom docker image, welche zum runnen der Server test genutzt wird.
-* docker-dev-db - Daten für die development DB (wird von mongodb verwaltet)* docker-dev-db - Daten für die development DB (wird von mongodb verwaltet)
+* Dockerfile-test - konfiguration vom docker image, welche zum runnen der Server test genutzt wird.
+* docker-dev-db - Daten für die development DB (wird von mongodb verwaltet)
+* docker-test-db - Daten für die test DB (wird von mongodb verwaltet)
 * LICENSE - 
 * README.md -
 * deploy.sh - Skript zum deployen, auf den HTW Server
