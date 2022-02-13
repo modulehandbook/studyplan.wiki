@@ -39,6 +39,7 @@ Im Client ordner ist alles, was mit der Vue-Seite zu tun hat.
 * .gitignore - 
 * Dockerfile-Dev - konfiguration vom development docker image
 * Dockerfile-Dev - konfiguration vom docker image, welche zum runnen der Server test genutzt wird.
+* docker-dev-db - Daten für die development DB (wird von mongodb verwaltet)* docker-dev-db - Daten für die development DB (wird von mongodb verwaltet)
 * LICENSE - 
 * README.md -
 * deploy.sh - Skript zum deployen, auf den HTW Server
