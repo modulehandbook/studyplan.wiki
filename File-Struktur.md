@@ -1,7 +1,3 @@
-# File Struktur
-Eine kurze Einführung in die grobe file-struktur
-
-***
 ## Überblick
 Im Root verzeichniss gibt es den Client Ordner, Die Express-Server-files, konfigurations files und utiliti-files zum developen und deployen.
 
