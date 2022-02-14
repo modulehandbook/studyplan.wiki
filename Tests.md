@@ -2,7 +2,7 @@
 ### Struktur
 * Die Tests sind umgesetzt mit jest und supertest
 * Die jest konfiguration ist in `jest.config.js`
-* Die Tests befinden sich im Ordner __tests__
+* Die Tests befinden sich im Ordner `__tests__`
 * Es gibt einen extra docker container für die test-DB und den zu testenden node-server. (docker-compose.test.yml)
 
 ### `__tests__`
